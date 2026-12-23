@@ -1,12 +1,18 @@
-<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Relay for Apple TV · Support</title><link rel="stylesheet" href="style.css">
-<main><nav><a href="./">Relay</a><a href="privacy.html">Privacy</a><a href="privacy.html#contact">Private contact</a></nav>
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>TellyHop for Apple TV · Support</title><link rel="stylesheet" href="style.css">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<style>
+nav a:first-child::before{content:none}
+nav img{display:block;max-width:100%;height:auto}
+@media(max-width:32rem){nav{row-gap:.75rem}nav a:first-child{flex-basis:100%}}
+</style>
+<main><nav><a href="./"><img src="TellyHop-OnDark.svg" width="200" alt="TellyHop"></a><a href="privacy.html">Privacy</a><a href="privacy.html#contact">Private contact</a></nav>
 <p class="kicker">Apple TV support</p><h1>How can we help?</h1>
-<p>Relay plays your authorized playlists. It includes a fictional demo so you can try the guide and player before connecting a source.</p>
+<p>TellyHop is an IPTV player for your own authorized playlists. It includes no TV subscription or channels. Select <strong>Try Demo</strong> to explore the guide and player with fictional listings and sample videos.</p>
 <h2>Getting started</h2>
-<details open><summary>How do I connect a playlist?</summary><p>Choose Add Source on the welcome screen or in Settings. For M3U, enter the playlist URL and an optional XMLTV guide. For Xtream, enter your server, username and password. Prefer HTTPS. Relay does not sell subscriptions or provide channels.</p></details>
-<details><summary>Why is my guide empty?</summary><p>Open the source in Settings and choose Refresh Program Guide. Check that your provider offers listings and that the guide matches the channels in your playlist.</p></details>
-<details><summary>What if a stream won’t play?</summary><p>Try another channel, then check your connection and subscription limits. Press Up during playback to look for Switch Stream. If the demo plays but a specific feed fails, ask your provider about availability and supported formats.</p></details>
-<details><summary>How do I manage viewing data?</summary><p>In Settings, choose Clear History and Ratings for the current viewer. Manage saved sources separately. See the <a href="privacy.html">privacy policy</a> for details.</p></details>
+<details open><summary>How do I connect a playlist?</summary><p>Choose <strong>Add Source</strong> on the welcome screen or in Settings. For M3U, enter the playlist URL and an optional XMLTV guide URL. For Xtream, enter your server address, username and password. Use HTTPS addresses for playlists, guides and streams. The Apple TV Store release cannot open HTTP-only feeds. Ask your provider for a secure address.</p></details>
+<details><summary>Why is my guide empty?</summary><p>Open your source in Settings. If you see <strong>Refresh Program Guide</strong>, select it. If the option is missing, check whether your provider offers listings or supplies a matching XMLTV guide URL.</p></details>
+<details><summary>What if a stream won’t play?</summary><p>Try another channel, then check your connection and subscription limits. Press Up during playback and choose <strong>Switch Stream</strong> if another feed is available. If the demo plays but a specific feed fails, ask your provider about availability and supported formats.</p></details>
+<details><summary>How do I manage viewing data?</summary><p>In Settings, choose <strong>Clear History and Ratings</strong> to remove the current viewer’s history, progress and ratings across all playlists. This keeps My List and saved sources. See the <a href="privacy.html">privacy policy</a> for details.</p></details>
 <h2>Report a problem</h2><p>Include your Apple TV model, tvOS version and steps to reproduce. GitHub issues are public. Never post credentials, playlist links, PINs, viewing history or screenshots with personal information.</p>
 <a class="action" href="https://github.com/ishan05/relay-support/issues/new">Open a public issue ↗</a>
 <footer><a href="privacy.html#contact">Send a private request</a><a href="privacy.html">Privacy policy</a></footer></main></html>
